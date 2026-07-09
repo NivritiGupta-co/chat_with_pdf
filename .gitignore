@@ -1,0 +1,39 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+.venv/
+env/
+
+# Environment variables / secrets
+.env
+
+# Logs
+logs/
+*.log
+
+# Vector database / embeddings
+vectorstore/
+chroma_db/
+faiss_index/
+*.faiss
+*.pkl
+
+# Local PDFs / uploaded files
+data/uploads/
+data/pdfs/
+*.pdf
+
+# Pytest / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDE / OS
+.vscode/
+.DS_Store
+Thumbs.db
